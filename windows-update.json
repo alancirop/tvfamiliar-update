@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 211,
-  "latestVersionName": "1.10.7",
-  "forceUpdate": false,
-  "installerUrl": "https://github.com/alancirop/tvfamiliar-update/releases/download/windows-1.10.7/Instalar-NovusTV-Windows.exe",
-  "installerSha256": "FBFA5134ADBEA933BA267701885BF6D25E2E548356155CAC5BA95739BAE0C2D4",
-  "message": "LPF Play se reproduce dentro de Novus PC con tu sesión de Novus."
+    "latestVersionCode":  212,
+    "latestVersionName":  "1.10.8",
+    "forceUpdate":  false,
+    "installerUrl":  "https://github.com/alancirop/tvfamiliar-update/releases/download/windows-1.10.8/Instalar-NovusTV-Windows.exe",
+    "installerSha256":  "B5E26A8579B24BD22B23B6F299269C76C2296DC4B17D48DBE1F295CE45B63410",
+    "message":  "Hay una nueva version de NovusTV para Windows."
 }
