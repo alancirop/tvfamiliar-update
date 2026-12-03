@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  212,
-    "latestVersionName":  "1.10.8",
+    "latestVersionCode":  213,
+    "latestVersionName":  "1.10.9",
     "forceUpdate":  false,
-    "installerUrl":  "https://github.com/alancirop/tvfamiliar-update/releases/download/windows-1.10.8/Instalar-NovusTV-Windows.exe",
-    "installerSha256":  "B5E26A8579B24BD22B23B6F299269C76C2296DC4B17D48DBE1F295CE45B63410",
-    "message":  "Hay una nueva version de NovusTV para Windows."
+    "installerUrl":  "https://github.com/alancirop/tvfamiliar-update/releases/download/windows-1.10.9/Instalar-NovusTV-Windows.exe",
+    "installerSha256":  "3d51633957107b41e853d2f30313a7e98126149f006e73e2f8e4fd73c7451be9",
+    "message":  "Actualizacion de Servidor 1: correcciones de Flow y HBO."
 }
