@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  210,
-    "latestVersionName":  "4.177",
-    "apkUrl":  "https://github.com/alancirop/tvfamiliar-update/releases/download/v210/tvfamiliar_v210.apk",
+    "latestVersionCode":  212,
+    "latestVersionName":  "4.179",
+    "apkUrl":  "https://github.com/alancirop/tvfamiliar-update/releases/download/v212/tvfamiliar_v212.apk",
     "forceUpdate":  true,
     "message":  "Actualizacion obligatoria. Toca ACTUALIZAR para continuar.",
-    "apkSha256":  "3ef2acb9ddf07fb920b9f21e6472931e3352ea07d73995841413065f652b46c4"
+    "apkSha256":  "7f3e3c6c76cb2e7d9586f98717e89b50c74d181d5beac9b3d9a16e7239355b81"
 }
