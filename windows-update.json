@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  216,
-    "latestVersionName":  "1.10.12",
+    "latestVersionCode":  217,
+    "latestVersionName":  "1.10.13",
     "forceUpdate":  false,
-    "installerUrl":  "https://github.com/alancirop/tvfamiliar-update/releases/download/windows-1.10.12/Instalar-NovusTV-Windows.exe",
-    "installerSha256":  "b3a9e010af44ebd2712f7e9836a5f1ff116fa416fac78f1356c8b98042067b40",
-    "message":  "Novus PC 1.10.12: seis estrenos en Cine, cartel de novedades y Papá Noel corregido."
+    "installerUrl":  "https://github.com/alancirop/tvfamiliar-update/releases/download/windows-1.10.13/Instalar-NovusTV-Windows.exe",
+    "installerSha256":  "0aa6114d1614d901d156f479aa51cc0f62ec979d76e120050a6d5e4e7cc0b407",
+    "message":  "Novus PC 1.10.13 · Mejoras de inicio de sesión y reconexión para cuentas ya verificadas en este equipo."
 }
