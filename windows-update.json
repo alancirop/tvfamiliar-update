@@ -1,8 +1,8 @@
 {
-    "latestVersionCode":  217,
-    "latestVersionName":  "1.10.13",
-    "forceUpdate":  false,
-    "installerUrl":  "https://github.com/alancirop/tvfamiliar-update/releases/download/windows-1.10.13/Instalar-NovusTV-Windows.exe",
-    "installerSha256":  "0aa6114d1614d901d156f479aa51cc0f62ec979d76e120050a6d5e4e7cc0b407",
-    "message":  "Novus PC 1.10.13 · Mejoras de inicio de sesión y reconexión para cuentas ya verificadas en este equipo."
+  "latestVersionCode": 218,
+  "latestVersionName": "1.10.14",
+  "forceUpdate": false,
+  "installerUrl": "https://github.com/alancirop/tvfamiliar-update/releases/download/windows-1.10.14/Instalar-NovusTV-Windows.exe",
+  "installerSha256": "8367C093A80ED895CD9ACEDCB4ADEB6D5B3235E840251A4C77E039A6A62206B9",
+  "message": "Hay una nueva versión de NovusTV para Windows."
 }
